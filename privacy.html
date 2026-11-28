@@ -25,11 +25,11 @@
 
 <section id="ko" lang="ko">
 <h1>AndDevCheck 개인정보처리방침</h1>
-<p class="sub">시행일: 2026년 11월 20일 · 문의: 6mvlab@gmail.com</p>
+<p class="sub">시행일: 2026년 11월 29일 · 문의: 6mvlab@gmail.com</p>
 
 <h2>1. 수집하는 정보</h2>
 <ul>
-  <li><b>계정 정보</b>: Google 로그인 시 사용자 식별자(UID)와 이름. 프로필 사진은 저장하지 않습니다. 이메일 주소는 로그인 인증에만 쓰이며 다른 사용자에게 공개되는 프로필에는 저장하지 않습니다.</li>
+  <li><b>계정 정보</b>: Google 로그인 시 사용자 식별자(UID)와 이름. 프로필 사진은 저장하지 않습니다. 이메일 주소는 로그인 인증에만 쓰이며 다른 사용자에게 공개되는 프로필에는 저장하지 않습니다. 이용 제한(차단)된 사용자의 재가입을 막기 위해 이메일 주소를 되돌릴 수 없는 해시값(SHA-256)으로만 변환해 저장하며, 이 값은 운영자만 볼 수 있습니다.</li>
   <li><b>사용자가 입력한 정보</b>: 닉네임, 등록한 앱의 이름·패키지명·아이콘·설명, 피드백, 개발자 소식(앱 개발자가 테스터에게 보내는 업데이트 안내), 다른 사용자에 대한 평가(👍/👎와 사유).</li>
   <li><b>테스트 참여 기록</b>: 참여한 테스트 앱, 설치 여부와 설치 출처(Google Play), 테스트 앱을 사용한 날짜.</li>
   <li><b>사용 기록 접근(PACKAGE_USAGE_STATS)</b>: 사용자가 허용한 경우에만, <b>사용자가 참여한 테스트 앱</b>이 어느 날짜에 실행되었는지를 기기 안에서 확인합니다. 서버에는 "사용한 날짜"만 저장하며, 다른 앱의 사용 기록·사용 시간·화면 내용은 수집하지 않습니다.</li>
@@ -51,7 +51,7 @@
 <p>정보는 Google Firebase(Authentication, Cloud Firestore)에 저장됩니다. 판매하거나 광고 목적으로 제3자에게 제공하지 않습니다. 정보는 계정을 삭제할 때까지 보관합니다.</p>
 
 <h2 id="delete">5. 계정과 데이터 삭제</h2>
-<p>앱의 <b>설정 → 계정 삭제</b>에서 바로 삭제할 수 있습니다. 삭제하면 프로필, 등록한 앱, 참여 기록, 피드백, 내가 남긴 평가가 지워집니다. 앱을 쓸 수 없는 경우 6mvlab@gmail.com으로 로그인한 Google 계정 이메일과 함께 삭제를 요청하면 30일 이내에 처리합니다.</p>
+<p>앱의 <b>설정 → 계정 삭제</b>에서 바로 삭제할 수 있습니다. 삭제하면 프로필, 등록한 앱, 참여 기록, 피드백, 내가 남긴 평가가 지워집니다. 단, 이용 제한된 계정의 이메일 해시값은 재가입 방지를 위해 남습니다. 앱을 쓸 수 없는 경우 6mvlab@gmail.com으로 로그인한 Google 계정 이메일과 함께 삭제를 요청하면 30일 이내에 처리합니다.</p>
 <p>다른 사용자가 나에게 남긴 평가와, 부정 이용으로 인한 이용 제한 기록은 악용 방지를 위해 남을 수 있습니다.</p>
 
 <h2>6. 권한</h2>
@@ -66,11 +66,11 @@
 
 <section id="en" lang="en">
 <h1>AndDevCheck Privacy Policy</h1>
-<p class="sub">Effective November 20, 2026 · Contact: 6mvlab@gmail.com</p>
+<p class="sub">Effective November 29, 2026 · Contact: 6mvlab@gmail.com</p>
 
 <h2>1. What we collect</h2>
 <ul>
-  <li><b>Account</b>: your user ID and name from Google sign-in. Your profile photo is not stored. Your email address is used only to sign you in and is not stored in the profile other users can see.</li>
+  <li><b>Account</b>: your user ID and name from Google sign-in. Your profile photo is not stored. Your email address is used only to sign you in and is not stored in the profile other users can see. To stop banned users from signing up again, we store only a one-way hash (SHA-256) of your email address, which only the operator can see.</li>
   <li><b>What you enter</b>: nickname, the name, package, icon and description of apps you register, feedback, developer updates (notes a developer sends to their testers), and ratings (👍/👎 with a reason) of other users.</li>
   <li><b>Test participation</b>: the test apps you joined, whether they are installed and from Google Play, and the days you used them.</li>
   <li><b>Usage access (PACKAGE_USAGE_STATS)</b>: only if you allow it, AndDevCheck checks on your device on which days <b>the test apps you joined</b> were opened. Only those dates are uploaded. We do not collect usage of any other app, time spent, or screen content.</li>
@@ -92,7 +92,7 @@
 <p>Data is stored in Google Firebase (Authentication, Cloud Firestore). We do not sell it or share it with third parties for advertising. Data is kept until you delete your account.</p>
 
 <h2 id="delete-en">5. Deleting your account and data</h2>
-<p>Delete your account in the app under <b>Settings → Delete account</b>. This removes your profile, registered apps, participation records, feedback and the ratings you gave. If you cannot use the app, email 6mvlab@gmail.com from the Google account you signed in with and we will delete it within 30 days.</p>
+<p>Delete your account in the app under <b>Settings → Delete account</b>. This removes your profile, registered apps, participation records, feedback and the ratings you gave. The email hash of a banned account is kept to prevent it from signing up again. If you cannot use the app, email 6mvlab@gmail.com from the Google account you signed in with and we will delete it within 30 days.</p>
 <p>Ratings other users gave you, and records of restrictions for abuse, may be kept to prevent misuse.</p>
 
 <h2>6. Permissions</h2>
@@ -107,11 +107,11 @@
 
 <section id="ja" lang="ja">
 <h1>AndDevCheck プライバシーポリシー</h1>
-<p class="sub">施行日：2026年11月20日・お問い合わせ：6mvlab@gmail.com</p>
+<p class="sub">施行日：2026年11月29日・お問い合わせ：6mvlab@gmail.com</p>
 
 <h2>1. 収集する情報</h2>
 <ul>
-  <li><b>アカウント</b>：Google ログインによるユーザー ID と名前。プロフィール写真は保存しません。メールアドレスはログイン認証にのみ使い、他のユーザーに公開されるプロフィールには保存しません。</li>
+  <li><b>アカウント</b>：Google ログインによるユーザー ID と名前。プロフィール写真は保存しません。メールアドレスはログイン認証にのみ使い、他のユーザーに公開されるプロフィールには保存しません。利用停止となったユーザーの再登録を防ぐため、メールアドレスは元に戻せないハッシュ値（SHA-256）に変換したものだけを保存し、運営者のみが閲覧できます。</li>
   <li><b>入力した情報</b>：ニックネーム、登録したアプリの名前・パッケージ名・アイコン・説明、フィードバック、開発者からのお知らせ（開発者がテスターに送る更新案内）、他のユーザーへの評価（👍/👎と理由）。</li>
   <li><b>テスト参加記録</b>：参加したテストアプリ、インストールの有無と入手元（Google Play）、テストアプリを使った日付。</li>
   <li><b>使用状況へのアクセス（PACKAGE_USAGE_STATS）</b>：許可した場合のみ、<b>参加中のテストアプリ</b>がどの日に起動されたかを端末内で確認します。サーバーには「使った日付」だけを保存し、他のアプリの使用状況・使用時間・画面の内容は収集しません。</li>
@@ -133,7 +133,7 @@
 <p>情報は Google Firebase（Authentication、Cloud Firestore）に保存されます。販売したり、広告目的で第三者に提供したりしません。アカウントを削除するまで保管します。</p>
 
 <h2 id="delete-ja">5. アカウントとデータの削除</h2>
-<p>アプリの<b>設定 → アカウント削除</b>からすぐに削除できます。プロフィール、登録したアプリ、参加記録、フィードバック、自分が付けた評価が削除されます。アプリを使えない場合は、ログインした Google アカウントのメールアドレスから 6mvlab@gmail.com へご連絡ください。30日以内に削除します。</p>
+<p>アプリの<b>設定 → アカウント削除</b>からすぐに削除できます。プロフィール、登録したアプリ、参加記録、フィードバック、自分が付けた評価が削除されます。ただし、利用停止となったアカウントのメールアドレスのハッシュ値は再登録防止のため残ります。アプリを使えない場合は、ログインした Google アカウントのメールアドレスから 6mvlab@gmail.com へご連絡ください。30日以内に削除します。</p>
 <p>他のユーザーから受けた評価と、不正利用による利用制限の記録は、悪用防止のため残る場合があります。</p>
 
 <h2>6. 権限</h2>
